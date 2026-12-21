@@ -6,3 +6,5 @@ mongodb-data
 bun.lock
 scripts/*
 test/
+tests/
+tsconfig.test.json
