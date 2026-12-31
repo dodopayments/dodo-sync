@@ -8,3 +8,6 @@ scripts/*
 test/
 tests/
 tsconfig.test.json
+AGENTS.md
+CLAUDE.md
+LESSONS.md
