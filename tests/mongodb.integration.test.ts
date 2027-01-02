@@ -59,6 +59,7 @@ const customerDetails: DodoPayments.Payments.CustomerLimitedDetails = {
 
 function payment(id: string, total: number): DodoPayments.Payments.PaymentListResponse {
     return {
+        billing_country: 'US',
         brand_id: 'brand_it_1',
         created_at: '2026-12-01T00:00:00Z',
         currency: 'USD',
@@ -90,6 +91,7 @@ function subscription(id: string, status: DodoPayments.Subscriptions.Subscriptio
         metadata: {},
         next_billing_date: '2027-01-01T00:00:00Z',
         on_demand: false,
+        pause_at_next_billing_date: false,
         payment_frequency_count: 1,
         payment_frequency_interval: 'Month',
         previous_billing_date: '2026-12-01T00:00:00Z',
@@ -101,7 +103,8 @@ function subscription(id: string, status: DodoPayments.Subscriptions.Subscriptio
         subscription_period_count: 12,
         subscription_period_interval: 'Month',
         tax_inclusive: false,
-        trial_period_days: 0
+        trial_period_days: 0,
+        trial_type: 'none'
     };
 }
 
